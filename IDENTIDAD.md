@@ -14,7 +14,9 @@ diseñar una pantalla.
 1. Fondo **papel cálido** `#fbf8f3`, nunca blanco puro. Texto **tinta** `#16202b`, nunca negro puro.
 2. Titulares en **Fraunces**, texto en **IBM Plex Sans**, código y datos en **IBM Plex Mono**. Ninguna otra letra: en el CSS se escribe siempre `var(--ait-serif)`, `var(--ait-sans)` o `var(--ait-mono)`, nunca el nombre de una fuente.
 3. Cabecera: **logotipo AIdeaText + sello NVIDIA Inception**, a la misma altura, a la izquierda; después el nombre del producto.
-4. Icono de pestaña: **la marca** (anillo + círculo rojo + dos azules) de este repo. Nunca el logotipo con letras reducido.
+4. Dos iconos, según el tamaño:
+   - **Icono de pestaña** (favicon, 16–32 px): **la marca** (anillo + círculo rojo + dos azules) de `iconos/`. A ese tamaño las letras no se leen.
+   - **Icono de producto** (directorios y tiendas de apps, plugins, avatares; 512 px o más): **el logotipo completo, con letras, tal cual**: `logos/logo-aideatext-512.png`. No se recorta ni se redibuja.
 5. Colores de acción: **azul** `#0b7ec5` (principal) y **rojo** `#ae0025` (secundaria o destacada). Son los dos colores del logotipo.
 
 ## 2. Tipografía
@@ -53,6 +55,7 @@ Todas están como variables `--ait-*` en `css/aideatext.css`.
 |---|---|
 | `logos/logo-aideatext.png` (156 px) | cabecera de cualquier página |
 | `logos/logo-aideatext-300.png` | impresos, presentaciones |
+| `logos/logo-aideatext-512.png` | icono de producto: directorio de plugins de Claude, tiendas de apps, avatares (§1, regla 4) |
 | `logos/nvidia-inception-color.svg` | sello NVIDIA Inception, siempre junto al logotipo |
 | `iconos/favicon.svg` | icono de pestaña (declarar primero) |
 | `iconos/favicon.ico` | en la raíz del sitio, declarado como `alternate icon` |
