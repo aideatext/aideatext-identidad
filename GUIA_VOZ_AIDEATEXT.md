@@ -10,7 +10,7 @@ Se aplica a todo lo que sale a nombre de AIdeaText: correos, cartas, posts, guí
 1. **Decir qué es AIdeaText y qué rama se usa.** Toda pieza explica en una frase qué es AIdeaText y nombra la rama que se presenta: **conText** para pensar una idea, **conCursa** para concursos, u otra rama cuando corresponda.
 2. **Llamado a contactar a Manuel.** Toda pieza termina con una invitación explícita a escribirle para resolver consultas, acordar convenios de cooperación u otros temas. Dirección por defecto: first.contact@aideatext.ai.
 3. **Programas de apoyo: "forma parte de", nunca "respaldado por".** AIdeaText *forma parte de* NVIDIA Inception, AWS Activate y Claude for Startups. Nunca decir que NVIDIA, AWS o Anthropic lo respaldan, apoyan, avalan o patrocinan.
-4. **El sello de NVIDIA siempre lleva su pie de marca.** Donde aparezca el logo de NVIDIA Inception va el texto: «© 2025 NVIDIA, the NVIDIA logo are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries».
+4. **El sello de NVIDIA siempre lleva su pie de marca.** Donde aparezca el logo de NVIDIA Inception va el texto: «© 2025 NVIDIA, the NVIDIA logo are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries». Y nunca va solo: siempre junto al logo de AIdeaText (regla de Manuel, 19-nov-2026).
 5. **Minedu y FONDEP: tono técnico y no confrontacional.** Se proponen soluciones y datos; no se critica la gestión ni se señalan errores de forma pública. Las observaciones van por separado y con cortesía.
 6. **Público: personas adultas.** Todos los servicios y productos de AIdeaText están destinados a personas mayores de 18 años. No se asume que el usuario es un estudiante escolar.
 7. **Menores de edad: solo por solicitud institucional.** Toda institución que quiera extender un producto a personas menores de edad debe escribir a **manuel.var.ale@aideatext.ai**. Cuando una pieza hable de uso en aulas escolares, debe incluir esta indicación.
@@ -60,7 +60,7 @@ La voz no cambia; el tono se ajusta.
 3. Datos clave en un recuadro (3 líneas máximo).
 4. **Qué es AIdeaText** (regla 1) y la rama o ramas que se ofrecen, con su botón.
 5. **Llamado a contactar a Manuel** (regla 2): botón "Escribirle a Manuel" + "o responda a este correo".
-6. Firma: con docentes, ONG e instituciones sin fines de lucro, "Manuel Vargas Alegría · Investigador principal en AIdeaText" (ver 5 bis); con autoridades puede añadirse "ex Administrador Nacional del SIAGIE (Minedu)".
+6. Firma: "Manuel Vargas Alegría / Investigador principal en AIdeaText / Ex Administrador Nacional del SIAGIE, MINEDU (2013-2025) · Ex especialista DITE, MINEDU (2019-2022)" (ver 5 bis).
 7. Tarjeta AIdeaText con "forma parte de" (regla 3).
 8. Pie: razón por la que recibe el correo, darse de baja, pie de NVIDIA (regla 4).
 
@@ -70,7 +70,10 @@ Si el correo menciona uso con estudiantes escolares, agregar la regla 7.
 
 Con docentes, ONG e instituciones sin fines de lucro, Manuel escribe como **investigador principal**, no como vendedor ni como fundador de una empresa.
 
-- **Firma:** Manuel Vargas Alegría · Investigador principal en AIdeaText.
+- **Firma (tres líneas):**
+  Manuel Vargas Alegría
+  Investigador principal en AIdeaText
+  Ex Administrador Nacional del SIAGIE, MINEDU (2013-2025) · Ex especialista DITE, MINEDU (2019-2022)
 - **Credencial en el texto:** "Como investigador académico, gestor público y desarrollador de software…".
 - **Tono:** cordial y breve; reconoce la labor del destinatario; invita, no vende. Las herramientas son parte de un proyecto de investigación más amplio: cambiar la forma en que evaluamos los aprendizajes de estudiantes y profesores a escala global.
 - **Honestidad sobre resultados:** no prometer que ganarán; "ganar es decisión del jurado".
@@ -95,7 +98,9 @@ Con docentes, ONG e instituciones sin fines de lucro, Manuel escribe como **inve
 > Sin otro particular, me despido de usted hasta una nueva oportunidad.
 >
 > Atentamente,
-> Manuel Vargas Alegría · Investigador principal en AIdeaText
+> Manuel Vargas Alegría
+> Investigador principal en AIdeaText
+> Ex Administrador Nacional del SIAGIE, MINEDU (2013-2025) · Ex especialista DITE, MINEDU (2019-2022)
 
 ## 6. Llamados a la acción aprobados
 
