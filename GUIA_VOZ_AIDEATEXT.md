@@ -127,6 +127,7 @@ Con docentes, ONG e instituciones sin fines de lucro, Manuel escribe como **inve
 - Colores: papel #fbf8f3 · panel #f2eee6 · borde #e5dfd4 · azul #0b7ec5 · rojo #ae0025 · tinta #16202b.
 - En el grafo de conText: azul = lo que pensó la persona; rojo = lo que aportó la IA; gris = el material.
 - Sello de NVIDIA junto al logo de AIdeaText, siempre con su pie (regla 4).
+- Videos: ver IDENTIDAD.md §11.
 
 ## 9. Cartas institucionales
 

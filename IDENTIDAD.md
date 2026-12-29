@@ -158,3 +158,30 @@ Reglas:
   mensajes con «no» («no guardamos» → «se borra al terminar»; «no es oficial»
   → «herramienta independiente»).
 - Al docente se le habla de usted.
+
+## 11. Logotipos en videos
+
+Se aplica a reels, demostraciones y videotutoriales.
+
+1. **Apertura y cierre.** El primer cuadro y el último llevan el logotipo de
+   AIdeaText y el sello NVIDIA Inception juntos, en ese orden y con la misma altura.
+2. **Aviso de NVIDIA.** Donde aparece el sello aparece el aviso del §4, legible y
+   durante todo el tiempo que el sello esté en pantalla. Mínimo 3 segundos.
+3. **Fondo papel** `#fbf8f3`. El sello se usa tal cual, sin recortar, recolorear
+   ni animar sus partes. Los dos logotipos entran y salen juntos, con un fundido lento.
+4. **Archivos:** `logos/logo-aideatext-512.png` y `logos/nvidia-inception-color.svg`.
+5. **Dos formatos**, compuestos por separado; ninguno es un recorte del otro:
+
+| | Vertical | Horizontal |
+|---|---|---|
+| Tamaño | 1080 × 1920 | 1920 × 1080 |
+| Altura de los logotipos | 190 px | 170 px |
+| Titular (Fraunces 650) | 92 px | 92 px |
+| Aviso de NVIDIA (Plex Sans 400, tinta-suave) | 25 px, a 21 % del borde inferior | 24 px, a 4 % del borde inferior |
+
+   En vertical el aviso va más arriba porque los botones y textos de las redes
+   sociales tapan la parte baja de la pantalla.
+6. **Idioma:** los textos en pantalla se hacen primero en inglés.
+7. **Cierre:** termina con la invitación a escribir a first.contact@aideatext.ai.
+8. **Datos de demostración:** si se ven cuentas o textos de ejemplo, no se
+   presentan como estudiantes reales.
