@@ -10,7 +10,7 @@ Se aplica a todo lo que sale a nombre de AIdeaText: correos, cartas, posts, guí
 1. **Decir qué es AIdeaText y qué rama se usa.** Toda pieza explica en una frase qué es AIdeaText y nombra la rama que se presenta: **conText** para pensar una idea, **conCursa** para concursos, u otra rama cuando corresponda.
 2. **Llamado a contactar a Manuel.** Toda pieza termina con una invitación explícita a escribirle para resolver consultas, acordar convenios de cooperación u otros temas. Dirección por defecto: first.contact@aideatext.ai.
 3. **Programas de apoyo: "forma parte de", nunca "respaldado por".** AIdeaText *forma parte de* NVIDIA Inception, AWS Activate y Claude for Startups. Nunca decir que NVIDIA, AWS o Anthropic lo respaldan, apoyan, avalan o patrocinan.
-4. **El sello de NVIDIA siempre lleva su pie de marca.** Donde aparezca el logo de NVIDIA Inception va el texto: «© 2025 NVIDIA, the NVIDIA logo are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries». Y nunca va solo: siempre junto al logo de AIdeaText (regla de Manuel, 19-nov-2026).
+4. **El sello de NVIDIA siempre lleva su pie de marca.** Donde aparezca el logo de NVIDIA Inception va el texto: «NVIDIA, the NVIDIA logo and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.». Y nunca va solo: siempre junto al logo de AIdeaText (regla de Manuel, 19-nov-2026).
 5. **Minedu y FONDEP: tono técnico y no confrontacional.** Se proponen soluciones y datos; no se critica la gestión ni se señalan errores de forma pública. Las observaciones van por separado y con cortesía.
 6. **Público: personas adultas.** Todos los servicios y productos de AIdeaText están destinados a personas mayores de 18 años. No se asume que el usuario es un estudiante escolar.
 7. **Menores de edad: solo por solicitud institucional.** Toda institución que quiera extender un producto a personas menores de edad debe escribir a **manuel.var.ale@aideatext.ai**. Cuando una pieza hable de uso en aulas escolares, debe incluir esta indicación.
@@ -108,6 +108,17 @@ Con docentes, ONG e instituciones sin fines de lucro, Manuel escribe como **inve
 - **Probar:** **Pruebe conText** · **Vea cómo funciona** (video).
 - **Aviso:** "Si quiere que le avisemos cuando abra, responda con la palabra CNPIE2027."
 - **Menores de edad:** "Si su institución quiere usarlo con estudiantes menores de edad, escríbame a manuel.var.ale@aideatext.ai."
+
+## 6 bis. Pregunta de la campaña 2027
+
+Toda la comunicación de 2027 gira en torno a esta pregunta (decisión de Manuel, 29-dic-2026):
+
+> **If AI can write the answer, what are you grading?**
+
+- El texto en inglés es literal. En español: «Si la IA puede escribir la respuesta, ¿qué está calificando?» (de usted, §4).
+- Se dirige a autoridades educativas y profesores. Después de la pregunta va siempre la invitación a escribir a first.contact@aideatext.ai.
+- **Límite:** AIdeaText muestra cómo se construye y cambia un texto. No se afirma que pruebe quién lo escribió, porque eso no está validado.
+- Primera pieza: reel de 30 segundos, vertical y horizontal.
 
 ## 7. Terminología
 
