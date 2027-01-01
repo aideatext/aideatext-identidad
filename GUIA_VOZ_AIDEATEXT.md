@@ -100,7 +100,7 @@ La voz no cambia; el tono se ajusta.
 3. Datos clave en un recuadro (3 líneas máximo).
 4. **Qué es AIdeaText** (regla 1) y la rama o ramas que se ofrecen, con su botón.
 5. **Llamado a contactar a Manuel** (regla 2): botón "Escribirle a Manuel" + "o responda a este correo".
-6. Firma: "Manuel Vargas Alegría / Investigador principal en AIdeaText / Ex Administrador Nacional del SIAGIE, MINEDU (2013-2025) · Ex especialista DITE, MINEDU (2019-2022)" (ver 5 bis).
+6. Firma: "Manuel Vargas Alegría / Investigador principal en AIdeaText / Ex Administrador Nacional del SIAGIE, MINEDU (2013-2015) · Ex especialista DITE, MINEDU (2019-2022)" (ver 5 bis).
 7. Tarjeta AIdeaText con "forma parte de" (regla 3).
 8. Pie: razón por la que recibe el correo, darse de baja, pie de NVIDIA (regla 4).
 
@@ -113,7 +113,7 @@ Con docentes, ONG e instituciones sin fines de lucro, Manuel escribe como **inve
 - **Firma (tres líneas):**
   Manuel Vargas Alegría
   Investigador principal en AIdeaText
-  Ex Administrador Nacional del SIAGIE, MINEDU (2013-2025) · Ex especialista DITE, MINEDU (2019-2022)
+  Ex Administrador Nacional del SIAGIE, MINEDU (2013-2015) · Ex especialista DITE, MINEDU (2019-2022)
 - **Credencial en el texto:** "Como investigador académico, gestor público y desarrollador de software…".
 - **Tono:** cordial y breve; reconoce la labor del destinatario; invita, no vende. Las herramientas son parte de un proyecto de investigación más amplio: cambiar la forma en que evaluamos los aprendizajes de estudiantes y profesores a escala global.
 - **Honestidad sobre resultados:** no prometer que ganarán; "ganar es decisión del jurado".
@@ -140,7 +140,7 @@ Con docentes, ONG e instituciones sin fines de lucro, Manuel escribe como **inve
 > Atentamente,
 > Manuel Vargas Alegría
 > Investigador principal en AIdeaText
-> Ex Administrador Nacional del SIAGIE, MINEDU (2013-2025) · Ex especialista DITE, MINEDU (2019-2022)
+> Ex Administrador Nacional del SIAGIE, MINEDU (2013-2015) · Ex especialista DITE, MINEDU (2019-2022)
 
 ## 6. Llamados a la acción aprobados
 
