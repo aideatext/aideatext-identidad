@@ -185,3 +185,23 @@ Se aplica a reels, demostraciones y videotutoriales.
 7. **Cierre:** termina con la invitación a escribir a first.contact@aideatext.ai.
 8. **Datos de demostración:** si se ven cuentas o textos de ejemplo, no se
    presentan como estudiantes reales.
+
+## 12. Ilustraciones e imagen para compartir
+
+Desde el 1 de enero de 2027 la imagen principal muestra **a las personas**, no
+la herramienta: la profesora escucha a su estudiante explicar su trabajo. El
+porqué está en [GUIA_VOZ_AIDEATEXT.md](GUIA_VOZ_AIDEATEXT.md), apartado 0.
+
+| Archivo | Para qué |
+|---|---|
+| `ilustraciones/conversacion-ancha.webp` (1920 × 1080) | fondos con texto a la izquierda |
+| `ilustraciones/conversacion-centrada.webp` (1920 × 1080) | teléfonos, láminas, publicaciones |
+| `ilustraciones/compartir-{en,es,fr,pt}.png` (1200 × 630) | la imagen que aparece al compartir un enlace |
+
+1. Los grafos van en segundo plano o donde se explica el método.
+2. Son personajes ilustrados: no se presentan como clientes ni como personas reales.
+3. El texto no se escribe sobre la escena: va a un lado, o sobre un fundido a
+   `lienzo`. Contraste mínimo 4,5:1.
+4. No se reduce a 256 colores: cambia el verde del sello de NVIDIA.
+5. La imagen para compartir lleva la promesa, la pregunta de 2027, los dos
+   logotipos y la dirección, en ese orden de importancia.
