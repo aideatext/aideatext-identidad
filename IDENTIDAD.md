@@ -138,7 +138,7 @@ El pie lleva, en este orden y nada más:
 
    > AIdeaText es una marca registrada en Ciudad de México, México, y gestionada
    > por la empresa ETAITE SAS. Nicolás San Juan 806, Narvarte Poniente, Benito
-   > Juárez, C.P. 03020. Contacto: hello@aideatext.ai. Teléfono: +52 55 9387 4260.
+   > Juárez, C.P. 03020. Contacto: first.contact@aideatext.ai. Teléfono: +52 55 9387 4260.
 
    El correo y el teléfono van como enlaces (`mailto:` y `tel:+525593874260`).
 2. **Aviso de marca de NVIDIA** (§4), debajo.
