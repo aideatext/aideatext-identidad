@@ -61,7 +61,7 @@ Decisión de Manuel, 1 de enero de 2027. **La gente compra para resolver un prob
 
 **Un párrafo:** AIdeaText es una plataforma de inteligencia artificial que hace visible el razonamiento de quien aprende: en lugar de dar respuestas, conversa con la persona y dibuja en un mapa qué ideas son suyas, cuáles aportó la IA y cuáles venían del material. Fue fundada en 2023 por Manuel Vargas Alegría y forma parte de NVIDIA Inception, AWS Activate y Claude for Startups.
 
-**Fecha oficial: 2023.** Es el año en que el proyecto fue aceptado en el programa de incubación Explora, del Instituto para el Futuro de la Educación del Tecnológico de Monterrey. La idea es de 2022, pero en toda pieza se escribe 2023 (precisión de Manuel, 1-ene-2027).
+**Fecha oficial: 2023.** Es el año en que el proyecto fue aceptado en el programa de incubación Explora, del Instituto para el Futuro de la Educación del Tecnológico de Monterrey. La idea es de 2022, pero en toda pieza se escribe 2023 (precisión de Manuel, 1-ene-2027). El Living Lab del IFE no fue la incubación: su director fue mentor del proyecto. No se escribe «incubado en el Living Lab».
 
 **Ramas (usar el nombre exacto):**
 
