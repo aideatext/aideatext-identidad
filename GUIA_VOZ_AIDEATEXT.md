@@ -1,9 +1,49 @@
 # Guía de voz y comunicación de AIdeaText
 
-Versión 1 · 16 de noviembre de 2026 · Responsable: Manuel Vargas Alegría
+Versión 2 · 1 de enero de 2027 · Responsable: Manuel Vargas Alegría
 Se aplica a todo lo que sale a nombre de AIdeaText: correos, cartas, posts, guías, landing pages, presentaciones, textos de interfaz.
 
 ---
+
+## 0. Primero la vida del cliente, después la herramienta
+
+Decisión de Manuel, 1 de enero de 2027. **La gente compra para resolver un problema, no por las funcionalidades.** Toda pieza muestra cómo será la vida de la persona cuando el problema esté resuelto. Las funcionalidades son el motor: están, pero no son el mensaje.
+
+**Promesa de AIdeaText**
+
+> **Grade with confidence again.** / **Vuelva a calificar con confianza.**
+
+«Confianza» quiere decir tener más elementos para juzgar. No quiere decir prueba de autoría.
+
+**El protagonista es el profesor universitario.** El estudiante es la recompensa. La autoridad es quien decide, y se le habla con la misma historia.
+
+| | Hoy | Cuando está resuelto |
+|---|---|---|
+| **Profesor** | Lee un texto impecable y no sabe qué está calificando | Llega a clase sabiendo qué preguntarle a cada estudiante |
+| **Estudiante** | Teme que no le crean, o entrega algo que no puede explicar | Explica su trabajo con seguridad, porque lo pensó |
+| **Autoridad** | Firma títulos y no sabe cómo responder por ellos | Puede explicar cómo se evalúa en su institución |
+
+| Producto | Lo que cambia en la vida de la persona |
+|---|---|
+| **AIdeaText** | Vuelva a calificar con confianza |
+| **conText** | Llegue con una idea que pueda defender |
+| **conCursa** | Entregue su proyecto sabiendo por qué cada parte está ahí |
+
+**Orden de toda pieza**
+
+1. Una escena que la persona reconozca como suya.
+2. La pregunta o el problema, en sus palabras.
+3. Cómo es su día cuando está resuelto.
+4. Una sola frase sobre cómo lo hace AIdeaText. Los detalles van en un enlace o más abajo.
+5. La invitación a escribir.
+
+**Prueba rápida:** si la primera frase habla de grafos, de IA o de AIdeaText, hay que empezar de nuevo.
+
+**No se promete** (no está medido): detectar quién escribió, ahorrar horas ni mejorar las notas. No se inventan testimonios ni clientes. Las escenas de ejemplo no llevan nombres que parezcan reales.
+
+**Excepción:** convocatorias, grants y cartas técnicas al Minedu o al FONDEP. Ahí el método y la evidencia van primero (§4).
+
+**Por confirmar:** esta posición es una hipótesis hasta conversar con profesores. Pregunta para esas conversaciones, sin mostrar el producto: «Cuénteme la última vez que calificó un trabajo y dudó». Sus palabras corrigen las de esta sección.
 
 ## 1. Reglas fijas (se cumplen siempre, sin excepción)
 
@@ -118,7 +158,8 @@ Toda la comunicación de 2027 gira en torno a esta pregunta (decisión de Manuel
 - El texto en inglés es literal. En español: «Si la IA puede escribir la respuesta, ¿qué está calificando?» (de usted, §4).
 - Se dirige a autoridades educativas y profesores. Después de la pregunta va siempre la invitación a escribir a first.contact@aideatext.ai.
 - **Límite:** AIdeaText muestra cómo se construye y cambia un texto. No se afirma que pruebe quién lo escribió, porque eso no está validado.
-- Primera pieza: reel de 30 segundos, vertical y horizontal.
+- La respuesta a la pregunta es la promesa de la §0: «Grade with confidence again.» / «Vuelva a calificar con confianza.»
+- Piezas: reel de los grafos (dic-2026) y reel de la profesora (ene-2027).
 
 ## 7. Terminología
 
@@ -148,6 +189,7 @@ Toda la comunicación de 2027 gira en torno a esta pregunta (decisión de Manuel
 
 ## 10. Lista de control antes de enviar
 
+- [ ] ¿Empieza por la vida de la persona y no por la herramienta? (0)
 - [ ] ¿Dice qué es AIdeaText y qué rama se usa? (1)
 - [ ] ¿Tiene llamado a contactar a Manuel? (2)
 - [ ] ¿Dice "forma parte de" y no "respaldado por"? (3)
